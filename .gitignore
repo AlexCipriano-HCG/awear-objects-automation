@@ -13,3 +13,6 @@ obj/
 ## OS
 Thumbs.db
 .DS_Store
+
+## Per-developer config override (see Awear.Generation.Configuration.AwearConfigLoader)
+appsettings.Local.json
