@@ -3,6 +3,7 @@
     <Project Path="src/Awear.Automation/Awear.Automation.csproj" />
     <Project Path="src/Awear.Cli/Awear.Cli.csproj" />
     <Project Path="src/Awear.Generation/Awear.Generation.csproj" />
+    <Project Path="src/Awear.Gui/Awear.Gui.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Awear.Automation.Tests/Awear.Automation.Tests.csproj" />
