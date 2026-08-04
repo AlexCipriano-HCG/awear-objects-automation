@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Awear.Automation/Awear.Automation.csproj" />
+    <Project Path="src/Awear.Cli/Awear.Cli.csproj" />
+    <Project Path="src/Awear.Generation/Awear.Generation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Awear.Automation.Tests/Awear.Automation.Tests.csproj" />
+    <Project Path="tests/Awear.Generation.Tests/Awear.Generation.Tests.csproj" />
+  </Folder>
+</Solution>

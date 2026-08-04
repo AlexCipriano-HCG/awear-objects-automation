@@ -1,0 +1,15 @@
+## .NET
+bin/
+obj/
+*.user
+
+## Visual Studio
+.vs/
+*.suo
+
+## Rider / JetBrains
+.idea/
+
+## OS
+Thumbs.db
+.DS_Store
